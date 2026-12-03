@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "timestamp": "2026-12-03T00:01:11.954826+00:00",
+  "timestamp": "2026-12-03T22:26:58.659153+00:00",
   "wallets": [
     {
       "id": "trc_01",
@@ -17,8 +17,8 @@
       "label": "TRC #2",
       "trc": {
         "address": "TDqCXTvZVMFcDTgXjhQZYfKfVnvJBRq3qp",
-        "TRX": 13.227151,
-        "USDT": 57550.485174
+        "TRX": 13.227169,
+        "USDT": 60273.485174
       },
       "erc": {}
     },
@@ -27,8 +27,8 @@
       "label": "TRC #3",
       "trc": {
         "address": "TMU15JwuJbpA3PvGVcdGYt54pkVmdrM61w",
-        "TRX": 10.370371,
-        "USDT": 167311.0
+        "TRX": 10.370399,
+        "USDT": 177454.0
       },
       "erc": {}
     },
@@ -68,7 +68,7 @@
       "trc": {
         "address": "TGDXj4ZupTumjPvqtaKvXcDkmbw8BCD1sh",
         "TRX": 0.105346,
-        "USDT": 152017.908646
+        "USDT": 161965.908646
       },
       "erc": {}
     },
@@ -77,8 +77,8 @@
       "label": "TRC #8",
       "trc": {
         "address": "TYCRLDYSei3JbJpcyJn9FDAmi1JVzfywiG",
-        "TRX": 296.61413,
-        "USDT": 16083.450147
+        "TRX": 296.614146,
+        "USDT": 24277.730147
       },
       "erc": {}
     },
@@ -88,7 +88,7 @@
       "trc": {
         "address": "TCto9LAWtAn4Q5GiGXsk6t8kUfczNgd9xX",
         "TRX": 0.506348,
-        "USDT": 76234.140799
+        "USDT": 96493.320799
       },
       "erc": {}
     },
@@ -277,8 +277,8 @@
       "label": "TRC #27",
       "trc": {
         "address": "TFbkxjfvWfVimjZmk1yvkN8jW4HiW9yKkT",
-        "TRX": 16.005807,
-        "USDT": 15087.572703
+        "TRX": 16.005816,
+        "USDT": 17354.572703
       },
       "erc": {}
     },
@@ -322,7 +322,7 @@
       "erc": {
         "address": "0xb74468D80E622333D47B79268a7F81e0C0CBEEd9",
         "ETH": 2e-09,
-        "USDT": 115.5,
+        "USDT": 5540.5,
         "USDC": 99.125374
       }
     },
@@ -333,7 +333,7 @@
       "erc": {
         "address": "0xDbbf9ad0B3aa50764F12c6937c30E5A3C67aEc45",
         "ETH": 0.007046625605017359,
-        "USDT": 53672.713792,
+        "USDT": 54493.713792,
         "USDC": 9038.014495
       }
     },
@@ -344,7 +344,7 @@
       "erc": {
         "address": "0xf6F078965fF8FBB86BCE68671Abb9b9dDCB3F831",
         "ETH": 0.05273241352741062,
-        "USDT": 15931.03788,
+        "USDT": 46931.03788,
         "USDC": 1570.000245
       }
     },
