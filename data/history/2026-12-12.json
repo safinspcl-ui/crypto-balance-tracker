@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "timestamp": "2026-12-12T00:01:11.256744+00:00",
+  "timestamp": "2026-12-12T12:36:17.220164+00:00",
   "wallets": [
     {
       "id": "trc_01",
@@ -68,7 +68,7 @@
       "trc": {
         "address": "TGDXj4ZupTumjPvqtaKvXcDkmbw8BCD1sh",
         "TRX": 0.435369,
-        "USDT": 15271.557909
+        "USDT": 16797.557909
       },
       "erc": {}
     },
@@ -77,8 +77,8 @@
       "label": "TRC #8",
       "trc": {
         "address": "TYCRLDYSei3JbJpcyJn9FDAmi1JVzfywiG",
-        "TRX": 278.445327,
-        "USDT": 51108.180147
+        "TRX": 278.445339,
+        "USDT": 54116.180147
       },
       "erc": {}
     },
@@ -87,8 +87,8 @@
       "label": "TRC #9",
       "trc": {
         "address": "TCto9LAWtAn4Q5GiGXsk6t8kUfczNgd9xX",
-        "TRX": 0.726372,
-        "USDT": 15068.334795
+        "TRX": 0.726374,
+        "USDT": 27568.334795
       },
       "erc": {}
     },
@@ -277,8 +277,8 @@
       "label": "TRC #27",
       "trc": {
         "address": "TFbkxjfvWfVimjZmk1yvkN8jW4HiW9yKkT",
-        "TRX": 16.005823,
-        "USDT": 18004.572703
+        "TRX": 11.032308,
+        "USDT": 12559.572703
       },
       "erc": {}
     },
