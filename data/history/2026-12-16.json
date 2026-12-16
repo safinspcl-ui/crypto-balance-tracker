@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "timestamp": "2026-12-16T00:00:46.655753+00:00",
+  "timestamp": "2026-12-16T10:23:48.541798+00:00",
   "wallets": [
     {
       "id": "trc_01",
@@ -27,8 +27,8 @@
       "label": "TRC #3",
       "trc": {
         "address": "TMU15JwuJbpA3PvGVcdGYt54pkVmdrM61w",
-        "TRX": 10.370495,
-        "USDT": 246356.0
+        "TRX": 10.370497,
+        "USDT": 249356.0
       },
       "erc": {}
     },
@@ -67,8 +67,8 @@
       "label": "TRC #7",
       "trc": {
         "address": "TGDXj4ZupTumjPvqtaKvXcDkmbw8BCD1sh",
-        "TRX": 0.435371,
-        "USDT": 48012.397909
+        "TRX": 0.435374,
+        "USDT": 48625.767909
       },
       "erc": {}
     },
@@ -77,8 +77,8 @@
       "label": "TRC #8",
       "trc": {
         "address": "TYCRLDYSei3JbJpcyJn9FDAmi1JVzfywiG",
-        "TRX": 266.337803,
-        "USDT": 51093.340147
+        "TRX": 266.337816,
+        "USDT": 52172.340147
       },
       "erc": {}
     },
@@ -87,8 +87,8 @@
       "label": "TRC #9",
       "trc": {
         "address": "TCto9LAWtAn4Q5GiGXsk6t8kUfczNgd9xX",
-        "TRX": 0.38138,
-        "USDT": 6045.134548
+        "TRX": 0.381381,
+        "USDT": 6865.264548
       },
       "erc": {}
     },
@@ -333,7 +333,7 @@
       "erc": {
         "address": "0xDbbf9ad0B3aa50764F12c6937c30E5A3C67aEc45",
         "ETH": 0.007046625605017359,
-        "USDT": 61367.713792,
+        "USDT": 61634.713792,
         "USDC": 9038.014495
       }
     },
