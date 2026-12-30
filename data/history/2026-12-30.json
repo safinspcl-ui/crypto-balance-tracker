@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "timestamp": "2026-12-30T00:00:50.863116+00:00",
+  "timestamp": "2026-12-30T03:52:30.211004+00:00",
   "wallets": [
     {
       "id": "trc_01",
@@ -17,7 +17,7 @@
       "label": "TRC #2",
       "trc": {
         "address": "TDqCXTvZVMFcDTgXjhQZYfKfVnvJBRq3qp",
-        "TRX": 13.323247,
+        "TRX": 13.371247,
         "USDT": 76246.185174
       },
       "erc": {}
@@ -87,7 +87,7 @@
       "label": "TRC #9",
       "trc": {
         "address": "TCto9LAWtAn4Q5GiGXsk6t8kUfczNgd9xX",
-        "TRX": 8.861911,
+        "TRX": 8.909911,
         "USDT": 101465.838834
       },
       "erc": {}
@@ -333,7 +333,7 @@
       "erc": {
         "address": "0xDbbf9ad0B3aa50764F12c6937c30E5A3C67aEc45",
         "ETH": 0.007001766294551864,
-        "USDT": 5704.714412,
+        "USDT": 6004.714412,
         "USDC": 9036.014897
       }
     },
