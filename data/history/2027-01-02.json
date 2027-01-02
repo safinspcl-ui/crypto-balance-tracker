@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "timestamp": "2027-01-02T00:00:43.853046+00:00",
+  "timestamp": "2027-01-02T03:48:49.531891+00:00",
   "wallets": [
     {
       "id": "trc_01",
@@ -187,7 +187,7 @@
       "label": "TRC #18",
       "trc": {
         "address": "TKYPAyB5fQoHwfXLEEt6yDEaLGeAzd5LRS",
-        "TRX": 0.0,
+        "TRX": 0.048,
         "USDT": 107.655569
       },
       "erc": {}
